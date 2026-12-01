@@ -1,18 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" fill="none">
   <defs>
-    <linearGradient id="bg" x1="40" y1="0" x2="1160" y2="420" gradientUnits="userSpaceOnUse"><stop stop-color="#070B14"/><stop offset=".48" stop-color="#0D1729"/><stop offset="1" stop-color="#14213D"/></linearGradient>
-    <linearGradient id="accent" x1="82" y1="0" x2="650" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#2DD4BF"/><stop offset=".48" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
-    <linearGradient id="ring" x1="830" y1="80" x2="1090" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#67E8F9"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
-    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="matrix(0 190 -260 0 1010 210)" gradientUnits="userSpaceOnUse"><stop stop-color="#38BDF8" stop-opacity=".18"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#94A3B8" stroke-opacity=".055"/></pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080D16"/>
+      <stop offset="1" stop-color="#101D2B"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="90" y1="0" x2="710" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35D6C5"/>
+      <stop offset="1" stop-color="#4B8DFF"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#A8C2D8" stroke-opacity=".055"/>
+    </pattern>
   </defs>
-  <rect width="1200" height="420" rx="28" fill="url(#bg)"/><rect width="1200" height="420" rx="28" fill="url(#grid)"/><rect width="1200" height="420" rx="28" fill="url(#halo)"/>
-  <circle cx="1010" cy="210" r="158" stroke="#67E8F9" stroke-opacity=".10"/><circle cx="1010" cy="210" r="126" stroke="url(#ring)" stroke-opacity=".26"/><circle cx="1010" cy="210" r="94" stroke="#A5B4FC" stroke-opacity=".30" stroke-dasharray="4 10"/><circle cx="1010" cy="210" r="62" stroke="#C4B5FD" stroke-opacity=".36"/><circle cx="1010" cy="210" r="9" fill="#5EEAD4"/>
-  <path d="M900 210h220M1010 100v220" stroke="#BAE6FD" stroke-opacity=".18"/><circle cx="900" cy="210" r="5" fill="#7DD3FC"/><circle cx="1071" cy="146" r="5" fill="#C4B5FD"/><circle cx="1010" cy="100" r="4" fill="#67E8F9"/>
-  <rect x="78" y="78" width="46" height="4" rx="2" fill="url(#accent)"/>
-  <text x="78" y="154" fill="#F8FAFC" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="43" font-weight="750" letter-spacing="-1.8">MOCHAMMAD BISMA PRASETYA</text>
-  <text x="81" y="202" fill="#BAE6FD" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="600" letter-spacing="2.4">SOFTWARE DEVELOPER  ·  GAME DEVELOPER</text>
-  <text x="81" y="247" fill="#CBD5E1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" letter-spacing=".28">Python specialist  /  Web applications  /  SA-MP &amp; open.mp</text>
-  <rect x="81" y="292" width="9" height="9" rx="4.5" fill="#5EEAD4"/><text x="102" y="301" fill="#94A3B8" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" letter-spacing="1.8">BUILDING USEFUL SOFTWARE, WITH CARE.</text>
-  <path d="M78 359h1044" stroke="#CBD5E1" stroke-opacity=".12"/><rect x="78" y="358" width="220" height="2" rx="1" fill="url(#accent)"/><text x="1122" y="388" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.5">INDONESIA · REMOTE READY</text>
+
+  <rect width="1200" height="420" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="18" fill="url(#grid)"/>
+  <path d="M0 0H760L615 420H0V0Z" fill="#0B1420" fill-opacity=".78"/>
+  <path d="M760 0L615 420" stroke="url(#edge)" stroke-width="2" stroke-opacity=".8"/>
+
+  <path d="M78 64H112" stroke="#42DCC8" stroke-width="4"/>
+  <text x="126" y="70" fill="#9DB2C7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="2.5">DEVELOPER PROFILE / ID</text>
+
+  <text x="76" y="183" fill="#F4F7FB" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="70" font-weight="800" letter-spacing="-2.5">BISMA</text>
+  <text x="78" y="238" fill="#F4F7FB" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="38" font-weight="700" letter-spacing="2">PRASETYA</text>
+
+  <text x="80" y="287" fill="#54D9CB" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="600" letter-spacing="1.5">IT DEVELOPER  /  FULL-STACK ENGINEER</text>
+  <text x="80" y="323" fill="#C1CDDA" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="16">Building useful systems. Keeping the important parts secure.</text>
+
+  <path d="M80 359H520" stroke="#D3E1EE" stroke-opacity=".18"/>
+  <text x="80" y="388" fill="#8799AC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="2">BACKEND  ·  WEB  ·  GAME SYSTEMS</text>
+
+  <text x="710" y="70" fill="#8296AA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="2">CURRENT FOCUS</text>
+  <path d="M710 88H1120" stroke="#C6D5E3" stroke-opacity=".18"/>
+
+  <text x="710" y="137" fill="#43D9C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">01</text>
+  <text x="754" y="137" fill="#E7EDF4" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="19" font-weight="650">Applications</text>
+  <text x="754" y="161" fill="#8FA2B5" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">Backend to interface</text>
+  <path d="M710 181H1120" stroke="#C6D5E3" stroke-opacity=".12"/>
+
+  <text x="710" y="224" fill="#43D9C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">02</text>
+  <text x="754" y="224" fill="#E7EDF4" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="19" font-weight="650">Application Security</text>
+  <text x="754" y="248" fill="#8FA2B5" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">Access control · safer systems</text>
+  <path d="M710 268H1120" stroke="#C6D5E3" stroke-opacity=".12"/>
+
+  <text x="710" y="311" fill="#43D9C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">03</text>
+  <text x="754" y="311" fill="#E7EDF4" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="19" font-weight="650">Game Development</text>
+  <text x="754" y="335" fill="#8FA2B5" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">Multiplayer logic · gameplay</text>
+
+  <path d="M710 370H1120" stroke="#C6D5E3" stroke-opacity=".18"/>
+  <text x="1120" y="394" text-anchor="end" fill="#71869B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.5">MASBISMAA / GITHUB</text>
 </svg>
