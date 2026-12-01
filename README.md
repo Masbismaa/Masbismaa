@@ -44,6 +44,9 @@ Poin utamanya:
 **Game development**  
 ![Pawn](https://img.shields.io/badge/%E2%99%9F-Pawn-334155?style=flat-square) ![SA--MP](https://img.shields.io/badge/SA--MP-E67E22?style=flat-square) ![open.mp](https://img.shields.io/badge/open.mp-2563EB?style=flat-square) ![Luau](https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=luau&logoColor=white)
 
+**Programming languages**  
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
 ## Yang saya perhatikan saat membangun aplikasi
 
 - Validasi input dan penggunaan parameter pada query database.
