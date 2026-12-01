@@ -42,7 +42,7 @@ Poin utamanya:
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 **Game development**  
-![Pawn](https://img.shields.io/badge/%E2%99%9F-Pawn-334155?style=flat-square) ![SA--MP](https://img.shields.io/badge/SA--MP-E67E22?style=flat-square) ![open.mp](https://img.shields.io/badge/open.mp-2563EB?style=flat-square)
+![Pawn](https://img.shields.io/badge/%E2%99%9F-Pawn-334155?style=flat-square) ![SA--MP](https://img.shields.io/badge/SA--MP-E67E22?style=flat-square) ![open.mp](https://img.shields.io/badge/open.mp-2563EB?style=flat-square) ![Luau](https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=luau&logoColor=white)
 
 ## Yang saya perhatikan saat membangun aplikasi
 
